@@ -1,6 +1,7 @@
-from fastapi import FastAPI
 import os
+
 import redis
+from fastapi import FastAPI
 
 app = FastAPI(title="Ops Ready Platform")
 
